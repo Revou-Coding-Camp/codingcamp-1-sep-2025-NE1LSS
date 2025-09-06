@@ -1,0 +1,146 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #fceef6;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  padding-top: 50px;
+}
+
+.todo-container {
+  background: #fff;
+  padding: 20px;
+  border-radius: 16px;
+  width: 500px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+  border: 2px solid #f8c6da;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 15px;
+  color: #e75480; 
+}
+
+.input-group {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 15px;
+}
+
+.input-group input, .input-group button {
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  outline: none;
+  font-size: 14px;
+}
+
+.input-group input[type="text"] {
+  flex: 1;
+  background: #fff0f6;
+  border: 1px solid #f8c6da;
+}
+
+.input-group input[type="date"] {
+  width: 150px;
+  background: #fff0f6;
+  border: 1px solid #f8c6da;
+}
+
+.input-group button {
+  background: #e75480;
+  color: #fff;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.input-group button:hover {
+  background: #d6436e;
+}
+
+.controls {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 15px;
+}
+
+.controls button {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+#btnFilter {
+  background: #f8c6da;
+  color: #333;
+}
+
+#btnFilter:hover {
+  background: #f4a5c0;
+}
+
+#btnDeleteAll {
+  background: #e75480;
+  color: #fff;
+}
+
+#btnDeleteAll.danger:hover {
+  background: #d6436e;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: center;
+  border: 1px solid #f8c6da;
+}
+
+thead {
+  background: #f8c6da;
+  color: #333;
+}
+
+th, td {
+  padding: 10px;
+  border-bottom: 1px solid #f8c6da;
+}
+
+tr:hover {
+  background: #fff0f6;
+}
+
+.empty {
+  text-align: center;
+  color: #888;
+}
+
+.status-done {
+  color: #4caf50;
+  font-weight: bold;
+}
+
+.status-pending {
+  color: #ff9800;
+  font-weight: bold;
+}
+
+.action-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #e75480;
+  margin: 0 3px;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.action-btn:hover {
+  color: #d6436e;
+}
